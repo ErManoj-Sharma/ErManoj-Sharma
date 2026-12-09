@@ -5,7 +5,6 @@
 ### Full Stack Developer · Teacher · Builder · Cybersecurity Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://manoj-sharma-portfolio.vercel.app)
-[![All Links](https://img.shields.io/badge/All_Links-39E09B?style=for-the-badge&logo=linktree&logoColor=white)]([Er.ManojSharma](https://manoj-sharma-portfolio.vercel.app/links)
 [![X Follow](https://img.shields.io/twitter/follow/ManojSharma1822?style=for-the-badge&logo=x&color=000000)](https://x.com/ManojSharma1822)
 
 </div>
