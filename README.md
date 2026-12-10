@@ -102,11 +102,11 @@ I build for the web and write down everything I learn. I publish free notes, tut
 ## 💻 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Manoj Sharma || Linear Algebra With 1 Variable ||](https://www.youtube.com/watch?v=WRC93zzuxGA)
-- [My Badge Ceremony || Management Secretary || MLVTEC Bhilwara](https://www.youtube.com/watch?v=AjSErCwxwjY)
-- [The Spark Foundation | Non-Tech | Poster Design | Manoj Sharma| #GRIPMAY2021 #TSF](https://www.youtube.com/watch?v=rf94MCSeEUE)
-- [Payment Gateway Integration || GRIP TASK #3 || The Spark Foundation || Manoj Sharma || #GRIPMAY21](https://www.youtube.com/watch?v=uUbhmWcYWms)
-- [Payment Gateway Integration || GRIP TASK #3 || The Spark Foundation || Manoj Sharma ||](https://www.youtube.com/watch?v=9sS-G96OlVc)
+- [Best Youtube Downloader App 2026 | 100% working  #YouTubeDownloader #YouTube #Downloader  #shorts](https://www.youtube.com/shorts/I6a-M6uJsPQ)
+- [How to Send Media in Telegram Bot | Photos, Videos, Audio &amp; More &lpar;Python&rpar;](https://www.youtube.com/watch?v=zhU7LHhnnjE)
+- [How to Use Chat Actions in Telegram Bots | PyTelegramBotAPI Guide](https://www.youtube.com/watch?v=vEEMoO8fWwI)
+- [Telegram Bot Text Formatting with Python | Markdown &amp; HTML Parse Mode #pytelegrambotapi  &lpar;L-8&rpar;](https://www.youtube.com/watch?v=FF-qHuHtskI)
+- [Telegram Bot Reply Types in Python | Send, Reply, Edit, Delete, Markdown &amp; Links &lpar;L-7&rpar;](https://www.youtube.com/watch?v=swx7lAKQEtk)
 <!-- YOUTUBE:END -->
 
 ## 🤝 Connect With Me
